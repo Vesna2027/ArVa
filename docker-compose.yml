@@ -1,0 +1,16 @@
+# ARVA shop — Linux container. Uses data-docker/ (a copy), not live data/.
+services:
+  arva:
+    build: .
+    ports:
+      - "8765:8765"
+    environment:
+      ARVA_BIND: "0.0.0.0"
+      ARVA_PORT: "8765"
+      ARVA_PORT_ALT: ""
+    env_file:
+      - .env
+    volumes:
+      # Copy of the DB for Docker checks — live data/ stays untouched
+      - ./data-docker:/app/data
+    restart: unless-stopped

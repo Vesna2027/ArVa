@@ -1,0 +1,12 @@
+.env
+# Каталог, заказы и chat_log — только на машине Валентины, не в git.
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/backups/
+data/*.backup-*
+data-docker/
+node_modules/
+dist/
+.DS_Store
+*.log

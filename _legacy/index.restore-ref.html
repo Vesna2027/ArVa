@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARVA — украшения ручной работы | Валентина</title>
+  <meta name="description" content="ARVA — украшения ручной работы из натуральных камней и жемчуга. Чокеры, браслеты, серьги и анклеты. Автор — Валентина." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,300&family=Manrope:wght@300;400;500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=card2" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">ARVA</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#about">О бренде</a>
+      <a href="#works">Украшения</a>
+      <a href="#shop">Магазин</a>
+      <button type="button" data-fit-open>Полезные советы</button>
+      <a href="#contact" data-contact-open>Связаться</a>
+    </nav>
+    <div class="header-tools">
+    <button class="header-fit" type="button" data-fit-open>Полезные советы</button>
+    <button class="header-cart" type="button" data-saved-open aria-label="Сохранённые">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 19.2s-6.4-3.9-6.4-8.1a3.55 3.55 0 0 1 6.4-2.1 3.55 3.55 0 0 1 6.4 2.1c0 4.2-6.4 8.1-6.4 8.1z" stroke="#79523D" stroke-width="2.5" stroke-linejoin="round"/>
+      </svg>
+      <span class="header-cart__count" data-saved-count hidden>0</span>
+    </button>
+    <button class="header-cart" type="button" data-cart-open aria-label="Корзина">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M3.75 5.25h2.05l1.55 10.15a1.2 1.2 0 0 0 1.18.98h9.15" stroke="#79523D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M7.9 8.15h12.35l-1.55 6.15H8.85" stroke="#79523D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="10.15" cy="19.15" r="1.15" stroke="#79523D" stroke-width="2.5"/>
+        <circle cx="16.55" cy="19.15" r="1.15" stroke="#79523D" stroke-width="2.5"/>
+      </svg>
+      <span class="header-cart__count" data-cart-count hidden>0</span>
+    </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Главный экран">
+      <div class="hero__content">
+        <h1 class="hero__title reveal">Украшения&nbsp;с<br>характером.</h1>
+        <p class="hero__lead reveal delay-1">
+          Натуральный жемчуг и камни.<br />
+          Созданы вручную, чтобы рассказать о вас без слов.
+        </p>
+        <div class="hero__actions reveal delay-2">
+          <a class="btn btn--primary hero__btn" href="#works">Смотреть украшения →</a>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <img src="images/hero.jpg" alt="Модель в украшениях ARVA из натурального жемчуга" class="hero__image" width="1600" height="1067" />
+      </figure>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section__inner about__grid">
+        <div class="about__copy">
+          <p class="eyebrow reveal">О бренде</p>
+          <h2 class="section__title reveal delay-1">Создаю красоту в деталях</h2>
+          <p class="reveal delay-2">
+            Меня зовут Валентина. Я создаю украшения из натурального жемчуга и камней, вкладывая в каждое изделие частичку своего вдохновения.
+          </p>
+          <p class="reveal delay-3">
+            Мне нравится сочетать фактуры, оттенки и формы, находить красоту в простых вещах и превращать её в украшения с характером.
+          </p>
+          <p class="reveal delay-4">
+            Для меня украшение — это не просто аксессуар. Это маленькая деталь, которая помогает женщине выразить свою индивидуальность без лишних слов.
+          </p>
+        </div>
+        <figure class="about__visual reveal delay-2">
+          <img src="images/about.jpg" alt="Многорядное ожерелье из жемчуга ARVA" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section works" id="works">
+      <div class="section__inner">
+        <p class="eyebrow reveal">Что я создаю</p>
+        <h2 class="section__title reveal delay-1">Украшения, в которых есть характер</h2>
+        <ul class="works__list">
+          <li class="works__item reveal">
+            <span class="works__name">Чокеры</span>
+            <span class="works__desc">Акцент, который задаёт настроение</span>
+          </li>
+          <li class="works__item reveal delay-1">
+            <span class="works__name">Браслеты</span>
+            <span class="works__desc">Камни и жемчуг в твоём ритме</span>
+          </li>
+          <li class="works__item reveal delay-2">
+            <span class="works__name">Серьги</span>
+            <span class="works__desc">Финальный штрих образа</span>
+          </li>
+          <li class="works__item reveal delay-3">
+            <span class="works__name">Анклеты</span>
+            <span class="works__desc">Лёгкий акцент для особенного настроения</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery" aria-label="Работы ARVA">
+      <div class="section__inner">
+        <p class="eyebrow reveal">Работы</p>
+        <h2 class="section__title reveal delay-1">Украшения с характером</h2>
+      </div>
+      <div class="gallery__track">
+        <figure class="gallery__frame gallery__frame--tall reveal">
+          <img src="images/gallery-1.jpg" alt="Модель в чокере и серьгах ARVA" />
+        </figure>
+        <figure class="gallery__frame reveal delay-1">
+          <img src="images/gallery-2.jpg" alt="Комплект с тигровым глазом" />
+        </figure>
+        <figure class="gallery__frame reveal delay-2">
+          <img src="images/gallery-3.jpg" alt="Серьги ARVA" />
+        </figure>
+        <figure class="gallery__frame gallery__frame--product reveal delay-1">
+          <img src="images/gallery-4.jpg" alt="Браслет ARVA из натурального камня" />
+        </figure>
+        <figure class="gallery__frame reveal delay-2">
+          <img src="images/gallery-5.jpg" alt="Жемчужный чокер с перламутром" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="section__inner process__grid">
+        <div class="process__copy">
+          <p class="eyebrow reveal">Процесс</p>
+          <h2 class="section__title reveal delay-1">Искусство создавать особенное</h2>
+          <p class="reveal delay-2">
+            В моей работе нет случайных деталей. Каждое украшение проходит путь от первой идеи до последнего штриха. Иногда замысел складывается сразу, иногда требует времени, поиска и новых решений.
+          </p>
+          <p class="reveal delay-3">
+            Мне хочется, чтобы среди моих украшений каждая женщина однажды встретила то самое — в котором узнает себя, свой характер, настроение и частичку своей индивидуальности.
+          </p>
+        </div>
+        <figure class="process__visual reveal">
+          <img src="images/process.jpg" alt="Материалы: коралл, жемчуг и подвески" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section belief">
+      <blockquote class="belief__quote reveal">
+        У каждой женщины своя история. Свой характер. Своя красота. Не бойтесь проявлять себя, ведь именно ваша неповторимость делает вас особенной.
+      </blockquote>
+    </section>
+
+    <section class="section values" id="values">
+      <div class="section__inner values__inner">
+        <p class="eyebrow reveal">Что для меня важно</p>
+        <h2 class="section__title reveal delay-1">Красота, творчество и свобода быть собой</h2>
+        <p class="section__lead reveal delay-2">
+          Мой стиль — сочетание лаконичности, женственности и характера.
+        </p>
+        <ul class="values__list">
+          <li class="reveal">Красота</li>
+          <li class="reveal delay-1">Творчество</li>
+          <li class="reveal delay-2">Свобода самовыражения</li>
+          <li class="reveal delay-3">Развитие</li>
+          <li class="reveal delay-4">Новые эксперименты</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="section__inner">
+        <p class="eyebrow">Магазин</p>
+        <h2 class="section__title" data-shop-title>Украшения в наличии</h2>
+        <button class="shop-back" type="button" data-shop-back hidden>Все разделы</button>
+        <div class="shop-groups" data-shop-groups>
+          <button type="button" data-shop-group="Чокеры">Чокеры</button>
+          <button type="button" data-shop-group="Браслеты">Браслеты</button>
+          <button type="button" data-shop-group="Серьги">Серьги</button>
+          <button type="button" data-shop-group="Комплекты">Комплекты</button>
+          <button type="button" data-shop-group="Колье">Колье</button>
+          <button type="button" data-shop-group="Анклеты">Анклеты</button>
+        </div>
+        <p class="shop-empty" data-shop-empty hidden>Пока здесь пусто. Новые украшения появятся совсем скоро.</p>
+        <div class="shop-grid" data-shop-grid hidden></div>
+      </div>
+    </section>
+
+    <div class="product-view" data-product-view hidden>
+      <button class="product-view__backdrop" type="button" data-product-close aria-label="Закрыть украшение"></button>
+      <div class="product-view__panel" role="dialog" aria-modal="true" aria-label="Украшение">
+        <button class="product-view__close" type="button" data-product-close aria-label="Закрыть">×</button>
+        <figure class="product-view__photo">
+          <img data-product-image alt="" />
+          <video data-product-video playsinline controls hidden></video>
+          <button class="shop-card__nav shop-card__nav--prev" type="button" data-product-prev aria-label="Предыдущее фото" hidden>‹</button>
+          <button class="shop-card__nav shop-card__nav--next" type="button" data-product-next aria-label="Следующее фото" hidden>›</button>
+          <button class="product-view__zoom" type="button" data-product-zoom aria-label="Увеличить фото">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="5.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M14.6 14.6L19 19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path class="product-view__zoom-plus" d="M10.5 8.1v4.8M8.1 10.5h4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path class="product-view__zoom-minus" d="M8.1 10.5h4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </figure>
+        <div class="product-view__info">
+          <p class="product-view__kicker" data-product-kicker></p>
+          <p class="shop-card__category" data-product-category hidden></p>
+          <h2 class="product-view__name" data-product-name></h2>
+          <p class="product-view__price" data-product-price></p>
+          <div class="product-view__facts">
+            <div class="product-view__fact" data-product-size-block hidden>
+              <p class="product-view__label">Размер</p>
+              <p class="product-view__fact-value" data-product-fit></p>
+              <button class="product-view__size-help" type="button" data-fit-open>Определить размер</button>
+            </div>
+            <div class="product-view__fact">
+              <p class="product-view__label">Наличие</p>
+              <p class="product-view__fact-value" data-product-status></p>
+              <p class="product-view__fact-note" data-product-qty></p>
+            </div>
+          </div>
+          <dl class="product-specs" data-product-specs>
+            <div data-spec="materials" hidden><dt>Материалы</dt><dd></dd></div>
+            <div data-spec="note" hidden><dt>Описание</dt><dd></dd></div>
+            <div data-spec="fittings" hidden><dt>Фурнитура</dt><dd></dd></div>
+            <div data-spec="kit" hidden><dt>Комплектация</dt><dd></dd></div>
+            <div data-spec="making" hidden><dt>Изготовление</dt><dd></dd></div>
+            <div data-spec="extra" hidden><dt>Дополнительно</dt><dd></dd></div>
+          </dl>
+          <div class="product-view__actions">
+            <button class="btn btn--primary product-view__buy" type="button" data-product-buy>Добавить в корзину</button>
+            <button class="product-view__icon" type="button" data-product-save aria-label="Сохранить">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 19.2s-6.4-3.9-6.4-8.1a3.55 3.55 0 0 1 6.4-2.1 3.55 3.55 0 0 1 6.4 2.1c0 4.2-6.4 8.1-6.4 8.1z"/>
+              </svg>
+            </button>
+            <button class="product-view__icon" type="button" data-product-share aria-label="Поделиться">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="product-view__ship">
+            <div class="product-view__ship-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3 7h11v10H3V7Zm11 3h4.2L21 13.2V17h-7V10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <circle cx="7" cy="18.2" r="1.4" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="17" cy="18.2" r="1.4" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <div>
+                <p class="product-view__ship-title">Доставка</p>
+                <p>По Казахстану. Сроки и стоимость при оформлении.</p>
+              </div>
+            </div>
+            <div class="product-view__ship-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3.5" y="6" width="17" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M3.5 10h17" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <div>
+                <p class="product-view__ship-title">Оплата</p>
+                <p>Способы оплаты уточняются при оформлении.</p>
+              </div>
+            </div>
+          </div>
+          <p class="product-view__brand">ARVA · украшения с характером</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="section contact" id="contact">
+      <div class="section__inner contact__inner">
+        <p class="eyebrow reveal">Связаться</p>
+        <h2 class="section__title reveal delay-1">Напишите — помогу подобрать</h2>
+        <p class="section__lead reveal delay-2">
+          Расскажу, что есть в наличии, и помогу выбрать украшение под ваше настроение.
+        </p>
+        <div class="contact__actions reveal delay-3">
+          <a class="btn btn--primary" href="https://instagram.com/arva_jewelry" target="_blank" rel="noopener noreferrer">@arva_jewelry</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> ARVA · Валентина. Music of stones.</p>
+  </footer>
+
+  <div class="cart" data-saved hidden>
+    <button class="cart__backdrop" type="button" data-saved-close aria-label="Закрыть сохранённые"></button>
+    <aside class="cart__panel" aria-label="Сохранённые">
+      <div class="cart__head">
+        <h2>Сохранённые</h2>
+        <button type="button" data-saved-close aria-label="Закрыть">×</button>
+      </div>
+      <p class="cart__empty" data-saved-empty>Пока ничего не сохранено.</p>
+      <ul class="cart__list" data-saved-list></ul>
+    </aside>
+  </div>
+
+  <div class="cart" data-cart hidden>
+    <button class="cart__backdrop" type="button" data-cart-close aria-label="Закрыть корзину"></button>
+    <aside class="cart__panel" aria-label="Корзина">
+      <div class="cart__head">
+        <h2>Корзина</h2>
+        <button type="button" data-cart-close aria-label="Закрыть">×</button>
+      </div>
+      <p class="cart__empty" data-cart-empty>Пока пусто. Украшения ждут в магазине.</p>
+      <ul class="cart__list" data-cart-list></ul>
+      <div class="cart__order" data-cart-order hidden>
+        <p class="cart__total">Итого <span data-cart-total>0 ₸</span></p>
+        <button class="btn btn--primary" type="button" data-checkout-open>Оформить заказ</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="chat" data-chat>
+    <section class="chat__panel" id="chat-panel" data-chat-panel hidden aria-label="Чат с Валентиной">
+      <button class="chat__resize" type="button" data-chat-resize aria-label="Изменить ширину чата"></button>
+      <button class="chat__resize chat__resize--height" type="button" data-chat-resize-height aria-label="Изменить высоту чата"></button>
+      <header class="chat__head">
+        <div>
+          <p class="chat__name">Валентина</p>
+          <p class="chat__status">консультант ARVA</p>
+        </div>
+        <button class="chat__close" type="button" data-chat-close aria-label="Закрыть чат">×</button>
+      </header>
+      <div class="chat__log" data-chat-log role="log" aria-live="polite"></div>
+      <div class="chat__suggestions" data-chat-suggestions>
+        <button type="button" data-chat-prompt>Что есть в наличии</button>
+        <button type="button" data-chat-prompt>Помочь подобрать</button>
+        <button type="button" data-chat-prompt>Хочу заказать</button>
+      </div>
+      <form class="chat__form" data-chat-form>
+        <div class="chat__files" data-chat-files hidden></div>
+        <div class="chat__compose">
+          <div class="chat__field">
+            <button class="chat__plus" type="button" data-chat-plus aria-label="Прикрепить файл или изображение">+</button>
+            <input class="chat__file-input" data-chat-file type="file" accept="image/*,.txt,.csv,.pdf,.md" multiple tabindex="-1">
+            <label class="chat__label" for="chat-message">Сообщение</label>
+            <textarea id="chat-message" name="message" rows="1" maxlength="500" placeholder="Напишите сообщение" autocomplete="off"></textarea>
+          </div>
+          <button class="chat__send" type="submit" aria-label="Отправить">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4.5 12h15M13.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          </button>
+        </div>
+      </form>
+    </section>
+    <button class="chat__toggle" type="button" data-chat-toggle aria-expanded="false" aria-controls="chat-panel">
+      <svg class="chat__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6.2 16.8 4.4 19.6c-.3.45.22.98.66.67L8.4 18.2A8.2 8.2 0 1 0 6.2 16.8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>
+      <span>Спросить AI</span>
+    </button>
+  </div>
+
+  <div class="fit-pop" data-fit hidden>
+    <button class="fit-pop__backdrop" type="button" data-fit-close aria-label="Закрыть полезные советы"></button>
+    <div class="fit-pop__panel" role="dialog" aria-modal="true" aria-labelledby="fit-pop-title">
+      <button class="fit-pop__close" type="button" data-fit-close aria-label="Закрыть">×</button>
+      <h2 id="fit-pop-title">Как определить размер</h2>
+      <button class="fit-pop__back" type="button" data-fit-back hidden>Назад</button>
+      <div class="fit-pop__kinds" role="tablist" aria-label="Вид украшения">
+        <button class="fit-pop__kind" type="button" role="tab" id="fit-tab-bracelet" data-fit-kind="bracelet" aria-controls="fit-guide-bracelet" aria-selected="false">Браслет</button>
+        <button class="fit-pop__kind" type="button" role="tab" id="fit-tab-choker" data-fit-kind="choker" aria-controls="fit-guide-choker" aria-selected="false">Чокер</button>
+        <button class="fit-pop__kind" type="button" role="tab" id="fit-tab-anklet" data-fit-kind="anklet" aria-controls="fit-guide-anklet" aria-selected="false">Анклет</button>
+      </div>
+      <div class="fit-pop__guides">
+        <article class="fit-pop__guide" id="fit-guide-bracelet" data-fit-guide="bracelet" role="tabpanel" aria-labelledby="fit-tab-bracelet" hidden>
+          <p class="fit-pop__step">1. Измерьте запястье</p>
+          <p>Оберните запястье сантиметровой лентой в самом узком месте — чуть ниже выступающей косточки.</p>
+          <p>Лента должна прилегать плотно, но без сильного натяжения.</p>
+          <p class="fit-pop__step">2. Добавьте запас на свободу облегания</p>
+          <p>К полученному числу прибавьте длину — в зависимости от того, как планируете носить браслет.</p>
+          <p>Плотная посадка, впритык — добавьте 0,5–1 см.</p>
+          <p>Свободная посадка, стандарт — добавьте 1,5 см.</p>
+          <p>Для массивных браслетов — добавьте 1,5–2 см: они забирают много внутреннего объёма.</p>
+          <p class="fit-pop__tip">Совет: если вы покупаете браслет в подарок и точный размер неизвестен, лучше выбрать модель с регулируемой застёжкой — удлинительной цепочкой.</p>
+        </article>
+        <article class="fit-pop__guide" id="fit-guide-choker" data-fit-guide="choker" role="tabpanel" aria-labelledby="fit-tab-choker" hidden>
+          <p class="fit-pop__step">1. Измерьте шею</p>
+          <p>Оберните сантиметровую ленту вокруг основания шеи в том месте, где планируете носить украшение.</p>
+          <p>Лента должна лежать ровно, без сильного натяжения, повторяя естественный контур.</p>
+          <p class="fit-pop__step">2. Добавьте комфортный запас</p>
+          <p>Чокеры плотно облегают шею, но в них должно быть удобно дышать и поворачивать голову.</p>
+          <p>Для очень плотной посадки прибавьте к полученному обхвату 1–1,5 см.</p>
+          <p>Стандартная классическая посадка, чуть выше ключиц — прибавьте 2 см.</p>
+          <p class="fit-pop__step">3. Учитывайте особенности конструкции и застёжки</p>
+          <p>Если у чокера есть цепочка-удлинитель — обычно около 5 см — длину легко подстроить под разную одежду.</p>
+          <p class="fit-pop__tip">Совет: стандартная длина классических чокеров — 35–40 см, но идеальный вариант лучше подбирать индивидуально по мерке обхвата шеи.</p>
+        </article>
+        <article class="fit-pop__guide" id="fit-guide-anklet" data-fit-guide="anklet" role="tabpanel" aria-labelledby="fit-tab-anklet" hidden>
+          <p class="fit-pop__step">1. Измерьте лодыжку</p>
+          <p>Оберните сантиметровую ленту вокруг самой узкой части лодыжки — чуть выше выступающей косточки.</p>
+          <p>Лента должна прилегать ровно и комфортно, без сильного натяжения.</p>
+          <p class="fit-pop__step">2. Добавьте запас на свободу облегания</p>
+          <p>Анклет не должен врезаться в кожу или сидеть впритык, иначе при ходьбе он будет давить или порвётся.</p>
+          <p>Для лёгкого облегания прибавьте к полученному обхвату 1–1,5 см.</p>
+          <p>Для свободной посадки — чтобы браслет изящно спускался чуть ниже косточки — прибавьте 2 см.</p>
+          <p class="fit-pop__tip">Совет: проверьте на практике. Возьмите обычную нитку нужной длины с учётом запаса и завяжите на ноге. Походите в ней дома пару минут, чтобы убедиться, что браслет не слетает и не мешает при ходьбе.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-pop" data-contact hidden>
+    <button class="contact-pop__backdrop" type="button" data-contact-close aria-label="Закрыть контакты"></button>
+    <div class="contact-pop__panel" role="dialog" aria-modal="true" aria-labelledby="contact-pop-title">
+      <button class="contact-pop__close" type="button" data-contact-close aria-label="Закрыть">×</button>
+      <p class="eyebrow">Связаться</p>
+      <h2 id="contact-pop-title">Напишите — помогу подобрать</h2>
+      <p class="contact-pop__lead">Расскажу, что есть в наличии, и помогу выбрать украшение под ваше настроение.</p>
+      <div class="contact-pop__actions">
+        <a class="btn btn--primary" href="https://ig.me/m/arva_jewelry" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="btn btn--ghost" data-contact-whatsapp hidden target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="btn btn--ghost" data-contact-telegram hidden target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stock-pop" data-stock-pop hidden>
+    <button class="stock-pop__backdrop" type="button" data-stock-close aria-label="Закрыть"></button>
+    <div class="stock-pop__panel" role="dialog" aria-modal="true" aria-labelledby="stock-pop-title">
+      <button class="stock-pop__close" type="button" data-stock-close aria-label="Закрыть">×</button>
+      <p class="eyebrow">Наличие</p>
+      <h2 id="stock-pop-title" data-stock-title>В наличии в одном экземпляре.</h2>
+      <p class="stock-pop__lead">Хотите узнать, возможен ли повтор?</p>
+      <div class="stock-pop__actions">
+        <button class="btn btn--primary" type="button" data-stock-yes>Да</button>
+        <button class="btn btn--ghost" type="button" data-stock-no>Нет</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="checkout" data-checkout hidden>
+    <button class="checkout__backdrop" type="button" data-checkout-close aria-label="Закрыть оформление"></button>
+    <form class="checkout__panel" data-checkout-form>
+      <button class="checkout__close" type="button" data-checkout-close aria-label="Закрыть">×</button>
+      <p class="eyebrow">Заявка</p>
+      <h2>Имя и телефон</h2>
+      <p class="checkout__lead">Оставьте контакты — я получу заказ и отвечу вам.</p>
+      <label>
+        Имя
+        <input type="text" name="name" required maxlength="80" autocomplete="name" placeholder="Анна" />
+      </label>
+      <label>
+        Телефон
+        <input type="tel" name="phone" required maxlength="20" inputmode="tel" autocomplete="tel" placeholder="+7 700 000 00 00" />
+      </label>
+      <p class="checkout__status" data-checkout-status></p>
+      <a class="btn btn--primary" data-checkout-link hidden target="_blank" rel="noopener noreferrer">Открыть чат</a>
+      <div class="checkout__actions">
+        <button class="btn btn--primary" type="submit" name="channel" value="whatsapp">WhatsApp</button>
+        <button class="btn btn--ghost" type="submit" name="channel" value="telegram">Telegram</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="catalog.js?v=stock1"></script>
+  <script src="script.js?v=tips8"></script>
+  <script src="shop.js?v=card1"></script>
+  <script src="chat.js?v=fit1"></script>
+</body>
+</html>

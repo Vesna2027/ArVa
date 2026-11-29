@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ARVA">
+  <rect width="32" height="32" rx="8" fill="#F5F1EB"/>
+  <path
+    fill="#9A5B55"
+    fill-rule="evenodd"
+    d="M16 6
+       L24.8 25.2 H21.2 L19.7 21.35 H12.3 L10.8 25.2 H7.2 L16 6 Z
+       M13.45 18.45 H18.55 L16 12.2 Z"
+  />
+  <circle cx="11.2" cy="14.5" r="1.55" fill="#E6DDD2"/>
+  <circle cx="16" cy="20.7" r="1.35" fill="#E6DDD2"/>
+</svg>

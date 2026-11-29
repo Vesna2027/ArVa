@@ -1,0 +1,42 @@
+.git
+.github
+.vscode
+.cursor
+node_modules
+dist
+.env
+*.log
+.tmp-server-*.txt
+server-out.log
+server-err.log
+
+# Live DB and Docker volume copy — mount at runtime, never bake into image
+data
+data-docker
+*.db
+*.db-wal
+*.db-shm
+
+# Archives / homework / samples (not needed at runtime)
+_backup_pdf_catalog_2026-11-12
+_checkpoint_editorial_pdf_2026-11-17_2350
+_checkpoint_editorial_redesign_2026-11-18_0113
+_checkpoint_invoice_pdf_2026-11-18_0137
+_homework_reports
+_legacy
+_pdf_samples
+_restore_2026-10-27
+
+# Reports / docs / misc local files
+AUDIT_*.md
+FIX_*.md
+CLEAN_*.md
+DOCKER_READINESS_REPORT.md
+DOCKER_REPORT.md
+DOCKER.md
+ARVA-otchet-*
+_audit_*.mjs
+IMG_*.jpeg
+*.docx
+*.png
+help.txt

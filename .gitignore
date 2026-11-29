@@ -1,14 +1,47 @@
+# Secrets
 .env
+.env.*
+!.env.example
+
 # Каталог, заказы и chat_log — только на машине Валентины, не в git.
-data/*.db
-data/*.db-wal
-data/*.db-shm
-data/backups/
-data/*.backup-*
+data/*
+!data/.gitkeep
 data-docker/
+
+# Dependencies & build
 node_modules/
 dist/
-.DS_Store
-*.log
 
+# Logs & temp
+*.log
+.tmp-*
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local checkpoints / samples / homework (не часть продукта)
+_backup_*/
+_checkpoint_*/
+_restore_*/
+_legacy/
+_pdf_samples/
+_homework_reports/
+_audit_*.mjs
+
+# Local reports & one-off media in root
+AUDIT_*.md
+CLEAN_REPORT_*.md
+DOCKER_REPORT.*
+DOCKER_READINESS_REPORT.md
+FIX_REPORT_*.md
+ARVA-otchet-*
+IMG_*.jpeg
+IMG_*.jpg
+IMG_*.png
+Снимок экрана*.png
+
+# GitHub Actions — нужен scope workflow у токена
 .github/workflows/
